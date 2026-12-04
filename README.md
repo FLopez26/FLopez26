@@ -1,7 +1,7 @@
 <h1 align="center">Hola, soy Fernando 👋</h1>
 
 <p align="center">
-  <b>Data Science & IA</b> · Machine Learning · NLP · Sistemas de recomendación<br>
+  <b>Data Science & IA</b> · Machine Learning · NLP · Sistemas de recomendación · Python<br>
   📍 Madrid
 </p>
 
